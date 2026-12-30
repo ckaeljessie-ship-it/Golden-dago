@@ -75,7 +75,7 @@ const DEFAULT_PRODUCTS = [
     "weight": "Sac 10 kg",
     "badge": "Chat 40/19,6",
     "inStock": true,
-    "image": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=400&auto=format&fit=crop&q=80",
+    "image": "assets/img/pro-vitality-chats.webp",
     "description": "Croquettes premium pour chats adultes, de la gamme France Croquettes. Formule 40/19,6 riche en protéines, de très haute qualité, pour soutenir la masse musculaire, l'énergie et la vitalité au quotidien. Réservé aux chats, ne convient pas aux chiens."
   },
   {
